@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///home/ai/Desktop/PORTFOLIO/Portfolio_3.0/src/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main className=\"min-h-screen\">\n      <div className=\"container mx-auto px-4 py-8\">\n        <h1 className=\"text-4xl font-bold\">Welcome to Lokesh M's Portfolio</h1>\n        <p className=\"mt-4\">Junior Software Engineer</p>\n      </div>\n    </main>\n  )\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,0RAAC;QAAK,WAAU;kBACd,cAAA,0RAAC;YAAI,WAAU;;8BACb,0RAAC;oBAAG,WAAU;8BAAqB;;;;;;8BACnC,0RAAC;oBAAE,WAAU;8BAAO;;;;;;;;;;;;;;;;;AAI5B"}}]
+}
